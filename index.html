@@ -128,10 +128,9 @@
     }
     @media (max-width: 640px) {
       .wrap { width: min(calc(100% - 32px), var(--max)); }
-      .site-header .wrap { display: block; padding-block: 16px; }
-      nav { margin-top: 13px; gap: 9px 4px; justify-content:space-between; }
-      @media (max-width: 376px) { nav { display:grid; grid-template-columns:repeat(3,auto); } }
-      nav a { font-size: .82rem; }
+      .site-header .wrap { display: block; padding-block: 10px 4px; }
+      nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin-top: 4px; }
+      nav a { display: grid; place-items: center; min-height: 44px; font-size: .85rem; }
       .section { padding-block: 61px; }
       .project { grid-template-columns: 1fr; gap: 10px; }
       .project { padding: 30px 0; }
@@ -150,7 +149,7 @@
     .hero .lead {margin:20px 0 24px}
     .hero .lead:has(+ .lead) {margin-bottom:12px}
     .hero .lead + .lead {margin-top:0}
-    .hero-aside h2 {font-size:1.5rem;margin:10px 0 14px}
+    .hero-aside h2 {font-size:1.75rem;margin:8px 0 12px}
     .section-head .intro {max-width:74ch;color:#395361;font-size:1.05rem}
     .hero-aside a {color:#a8e4d5;font-size:.94rem}
     .hero-aside p {margin:12px 0 18px}
@@ -177,7 +176,7 @@
     #service h3 {margin-bottom:12px}
     .publication p {margin-bottom:5px}
     @media(max-width:900px){.research-row{grid-template-columns:1fr;gap:24px}figure{max-width:500px}}
-    @media(max-width:640px){.hero .role{font-size:1.18rem}.hero .lead,.hero-aside p{font-size:1rem}.hero .wrap{padding-block:36px}.hero-aside{padding-left:17px}.button{padding:10px 13px}figure{padding:17px}.bar{font-size:.72rem}.sample{gap:8px}.section{padding-block:46px}.sources{gap:6px 16px}.hero h1{font-size:2.7rem}.project-meta .years{display:block;margin-left:0}}
+    @media(max-width:640px){.hero .role{font-size:1.18rem}.hero .lead,.hero-aside p{font-size:1rem}.hero .wrap{padding-block:22px;gap:20px}.hero-aside{padding-left:17px}.button{padding:10px 13px}figure{padding:17px}.bar{font-size:.72rem}.sample{gap:8px}.section{padding-block:46px}.sources{gap:6px 16px}.hero h1{font-size:2.7rem}.project-meta .years{display:block;margin-left:0}}
     .miit {margin:24px 0 16px;padding:24px;background:#edf5f3;border-left:3px solid var(--teal)}
     .miit h4 {margin:0 0 12px;font-size:1.15rem;line-height:1.35}
     .miit dl {display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:15px;padding-top:18px;border-top:1px solid #c3dcd7}
@@ -185,6 +184,14 @@
     .miit dd {margin:0;color:var(--teal-dark);font-size:clamp(1.25rem,2vw,1.65rem);font-weight:700}
     .miit small{display:block;margin-top:12px}.miit dt,.miit small {color:#405965;font-size:.87rem;line-height:1.4}
     @media(max-width:740px){.miit dl{grid-template-columns:1fr}.miit{padding:17px}}
+    @media (max-width: 640px) {
+      .hero h1, .hero .role { margin-bottom: 6px; }
+      .hero .position { margin-bottom: 0; }
+      .hero .lead { margin: 14px 0 16px; line-height: 1.52; }
+      .hero .lead:has(+ .lead) { margin-bottom: 10px; }
+      .hero-aside h2 { margin: 4px 0 8px; }
+      .hero-aside p { margin: 8px 0 12px; }
+    }
   </style>
 </head>
 <body>
@@ -290,7 +297,7 @@
             <p>Ask a language model to fit two sightseeing stops in before an evening train and it may suggest a trip that looks fine on paper but leaves too little time to get to the station.</p>
             <p>I led the technical design of Huang Xiaoxi for Guizhou’s provincial digital tourism program. A language model interprets the conversation. A symbolic planner builds the itinerary around train and flight schedules, hotel location, opening hours, visit duration and travel time between stops.</p>
             <p>The project won second prize in the 2025 Culture and Tourism Data Innovation Application Competition. The early demo shows the agent under its original name, Guigui.</p>
-            <p class="sources"><a href="travel-agent-demo-2025-preview.mp4">Watch the 72-second demo</a> <a href="https://gz.people.com.cn/n2/2025/0828/c396692-41335841.html">How the planner works</a> <a href="https://paper.people.com.cn/rmrb/pc/content/202606/21/content_30164052.html">People’s Daily</a> <a href="https://gz.people.com.cn/n2/2025/0912/c371755-41349604.html">Award</a></p>
+            <p class="sources"><a href="travel-agent-demo-2025-preview.mp4">Watch the demo</a> <a href="https://www.gzstv.com/a/f3902f96d868437599b447ad98bf53df">How the planner works</a> <a href="https://paper.people.com.cn/rmrb/pc/content/202606/21/content_30164052.html">People’s Daily</a> <a href="https://movement.gzstv.com/news/detail/K7LAm/">Award</a></p>
           </div>
         </article>
 
