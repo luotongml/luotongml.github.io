@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tong Luo researches data-efficient learning, knowledge-grounded dialogue, and task-oriented AI agents, and leads their deployment in industry.">
-  <title>Tong Luo · Dialogue Systems, Machine Learning, and Applied AI</title>
+  <title>Tong Luo · Applied AI, Active Learning, and Intelligent Systems</title>
   <style>
     :root {
       --ink: #172b3b;
@@ -187,24 +187,23 @@
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap">
         <div>
-          <p class="eyebrow">Dialogue systems · Machine learning · Applied AI</p>
+          <p class="eyebrow">Applied AI · Machine learning · Dialogue systems</p>
           <h1 id="hero-title">Tong Luo, Ph.D.</h1>
-          <p class="role">Researcher, technical founder, and AI systems architect</p>
-          <p class="lead">I work on data-efficient learning, knowledge-grounded question answering, and task-oriented agents. At Ronghui Jinxin, I have led systems that turn financial knowledge into dialogue and use structured data and reasoning to make agent outputs more useful in real workflows.</p>
+          <p class="role">Applied AI researcher · Founder and Chairman, Ronghui Jinxin</p>
+          <p class="lead">I design AI systems that draw on documents and data to answer questions, assess credit risk and plan trips. My research began with a question about expert time: when a model needs more examples, which ones should a human label first?</p>
           <div class="actions">
             <a class="button primary" href="#publications">Research and publications</a>
-            <a class="button secondary" href="#systems">Explore dialogue systems</a>
+            <a class="button secondary" href="#systems">Explore deployed systems</a>
             <a class="button secondary" href="https://openreview.net/profile?id=~Tong_Luo6">OpenReview profile</a>
           </div>
           <div class="hero-facts" aria-label="Selected background">
             <span>First-author research in JMLR</span>
             <span>Founded Ronghui Jinxin in 2010</span>
-            <span>Financial dialogue and agent-system technical lead</span>
           </div>
         </div>
         <aside class="hero-aside" aria-label="Research focus">
-          <span class="small">Areas I can assess</span>
-          <p>Knowledge-grounded dialogue and QA; task-oriented LLM agents; and evaluation of interactive plans under real-world constraints. My broader methods background includes data-efficient information extraction.</p>
+          <span class="small">Current research</span>
+          <p>How can an AI agent reliably complete a long task? I study how to combine language models with explicit rules, from checking a train connection to tracing a figure in a credit report back to its source.</p>
         </aside>
       </div>
     </section>
@@ -219,7 +218,7 @@
         <div class="thread">
           <div class="thread-item">
             <div class="thread-year">2004–2005</div>
-            <div><h3>Which examples are worth labeling?</h3><p>My first-author work introduced and tested Breaking Ties for selecting informative examples in multiclass SVM learning.</p></div>
+            <div><h3>Which examples are worth labeling?</h3><p>I developed Breaking Ties for multiclass active learning. It asks an expert to label examples where the model assigns nearly equal probabilities to its two most likely answers.</p></div>
           </div>
           <div class="thread-item">
             <div class="thread-year">2018–2020</div>
@@ -249,7 +248,7 @@
         <div class="section-head">
           <p class="eyebrow">Selected systems</p>
           <h2 id="systems-title">Research ideas in deployed settings</h2>
-          <p class="section-intro">Two dialogue systems and one related document agent show how I approach knowledge acquisition, grounding, planning, and evaluation in deployed settings.</p>
+          <p class="section-intro">Four projects illustrate how I use active learning, structured data and explicit constraints to solve different problems in finance, travel and energy.</p>
         </div>
 
         <article class="project" aria-labelledby="financial-dialogue-title">
@@ -260,7 +259,7 @@
             <div class="project-details">
               <p><span class="label">Technical challenge</span>Large-scale extraction from documents needed labeled examples, while structured financial data lived across different databases. Useful answers required connections between entities and facts from both sources.</p>
               <p><span class="label">Design I led</span>I combined active learning and weak supervision for document-based knowledge acquisition with a data graph of key databases, tables, fields, and metadata. Entity alignment and data lineage helped connect the two graphs for dialogue and writing workflows.</p>
-              <p><span class="label">Design trade-off</span>The combined foundation could draw on structured data as well as extracted relationships instead of only matching prewritten FAQs. It also supported intelligent writing and report drafting; intent understanding remained distinct from end-to-end answer quality.</p>
+              <p><span class="label">Industry use</span>In 2019–2020, Ronghui and Yunmatong jointly developed a conversational AI system under a national AI program of China’s Ministry of Industry and Information Technology. The project report recorded over 20 million daily system calls and more than 50 million users across finance and telecommunications.</p>
             </div>
             <p class="sources">Talk video: <a href="https://hub.baai.ac.cn/view/4136">CCKS 2020 Industry Forum — Knowledge Platform and Intelligent Writing: Integrating Knowledge and Data</a> (the knowledge-graph/data-graph architecture appears around 9–10 minutes).</p>
           </div>
@@ -270,36 +269,45 @@
           <div class="project-meta"><span class="number">02</span>Conversational agent<span class="years">2025–present</span></div>
           <div class="project-copy">
             <h3 id="huang-title">Huang Xiaoxi travel agent</h3>
-            <p class="summary">A consumer-facing conversational agent for open-ended travel planning in Guizhou. An itinerary has to work in the world, not just read fluently: opening hours, travel times, available services, and changing preferences all matter.</p>
+            <p class="summary">Huang Xiaoxi is a travel assistant for Guizhou’s provincial digital tourism program. Travelers describe their preferences in conversation and receive a day-by-day itinerary.</p>
             <div class="project-details">
-              <p><span class="label">Design I led</span>As overall technical lead, I combined LLM dialogue with structured destination and service data and symbolic reasoning over practical itinerary constraints.</p>
-              <p><span class="label">Evaluation approach</span>In product development, we used human judgments of whether complete itineraries were usable, rather than treating fluent text as a sufficient result.</p>
+              <p><span class="label">Design I led</span>I led the technical design. A language model interprets the traveler’s request. A symbolic planner checks whether the stops fit together given train and flight schedules, hotel location, opening hours, time at each attraction and travel between stops.</p>
+              <p><span class="label">Evaluation</span>We asked people to review complete itineraries for feasibility. The project received <a href="https://gz.people.com.cn/n2/2025/0912/c371755-41349604.html">second prize in the 2025 Culture and Tourism Data Innovation Application Competition</a>.</p>
             </div>
             <p class="sources">Public sources: <a href="https://gz.people.com.cn/n2/2025/0828/c396692-41335841.html">People.cn on the hybrid architecture</a>; <a href="https://paper.people.com.cn/rmrb/pc/content/202606/21/content_30164052.html">People's Daily on the travel service</a>.</p>
             <p class="sources">Early product demonstration: <a href="travel-agent-demo-2025-preview.mp4">a February 2025 side-by-side travel-planning example</a>, shown under the prototype name “Guigui” before the Huang Xiaoxi launch. The demo retains Guizhou Tourism Digital Network branding; I led the consumer-agent architecture at Ronghui Jinxin. This illustrates one scenario, not a controlled benchmark.</p>
           </div>
         </article>
 
-        <p class="section-intro support-intro">A related line of work applies the same interest in grounded information and human judgment to document-intensive decision support.</p>
-
         <article class="project" aria-labelledby="bank-title">
           <div class="project-meta"><span class="number">03</span>Document and decision agent<span class="years">2024 onward</span></div>
           <div class="project-copy">
-            <h3 id="bank-title">Bank credit-analysis agents</h3>
-            <p class="summary">I initiated an agent-based product line for bank credit analysis and report writing. It has been used by Zhongyuan Bank, Bank of Zhengzhou, Bank of Hebei, Bank of Qingdao, Bank of Chongqing, and Postal Savings Bank of China’s Beijing Branch. Individual deployments differ in their modules, data sources, and review workflows.</p>
+            <h3 id="bank-title">AI assistants for bank credit reports</h3>
+            <p class="summary">I initiated an agent-based product line for bank credit analysis and report writing. It has been used by Zhongyuan Bank, Bank of Zhengzhou, Bank of Hebei, Bank of Qingdao, Bank of Chongqing, and Postal Savings Bank of China’s Beijing Branch.</p>
             <div class="project-details">
-              <p><span class="label">Design question</span>How can an LLM analyze a specific borrower using heterogeneous bank documents and data, follow credit procedures, and produce a report that an analyst can inspect and revise?</p>
-              <p><span class="label">Design I led</span>I combined explicit credit workflows, streamlined data integration, case-specific financial analysis, policy-informed suggestions, and a human writing and review workspace. Repeatable steps guide the agent; analysts retain control of the report.</p>
-              <p><span class="label">Published client case</span>For corporate due-diligence report writing, Zhongyuan Bank reported a reduction from seven days to under ten minutes.</p>
+              <p><span class="label">Report design</span>I divided long reports into sections and assigned each agent the records it needed. The system retrieves facts and figures from their sources separately from the analysis generated by the language model. Analysts can trace a figure back to the original record and edit the draft.</p>
+              <p><span class="label">Bank workflows</span>At Postal Savings Bank of China’s Beijing Branch, a search agent cross-checks information across documents and keeps the source references. At Bank of Qingdao, analysts can revise long reports together in an online editor.</p>
+              <p><span class="label">Reported outcomes</span>Zhongyuan Bank reported that drafting a corporate due diligence report took under ten minutes, down from seven days. A <a href="https://mp.weixin.qq.com/s/4iQm05UNve3_mbfNdBfVsw">Bank of Qingdao case study</a> reported a reduction from seven days to within fifteen minutes, with over 80% of report writing automated.</p>
             </div>
             <p class="sources">Public source: <a href="https://mp.weixin.qq.com/s/-AdzRStKc7ug4a13UX8_Vg">Zhongyuan Bank case in <em>Financial Computerizing</em>, 2025</a>. In that publication, Rihui Ouyang described the project as one of the first successful LLM applications in commercial-bank credit.</p>
           </div>
         </article>
 
+        <article class="project" aria-labelledby="risk-title">
+          <div class="project-meta"><span class="number">04</span>Credit risk<span class="years">2021–present</span></div>
+          <div class="project-copy">
+            <h3 id="risk-title">Assessing credit risk between financial reports</h3>
+            <p class="summary">A series of legal disputes or adverse news reports can signal trouble before it appears in a company’s accounts. I designed CNOOC’s counterparty risk models to weigh those signals alongside financial statements and internal transaction histories.</p>
+            <div class="project-details">
+              <p><span class="label">Model design</span>With few confirmed defaults, we focused training on cases the model found hard to distinguish. For companies with limited financial histories, we used a separate score based on observable risk indicators.</p>
+              <p><span class="label">Applications</span>CNOOC uses the system for sales and supply-chain risk. A CNPC group customer deployed the software for supplier assessment. We later adapted the approach to merchant credit on a Zhejiang e-commerce platform, using order histories, customer feedback and complaints.</p>
+            </div>
+          </div>
+        </article>
+
         <div class="minor-work">
-          <h3>Other selected work</h3>
-          <p><strong>Energy supply-chain risk:</strong> I designed algorithms and architecture combining company records with structured data to assess counterparty default risk. My team implemented the software in a CNOOC credit-risk project and later in a supplier-risk project within the CNPC group.</p>
-          <p><strong>Online-market monitoring:</strong> I designed information-extraction, entity-resolution, knowledge-graph, and risk-analysis models for national online-trading monitoring work and a later related Zhejiang Fair Online initiative. Active learning prioritized uncertain examples for human labeling.</p>
+          <h3>E-commerce monitoring</h3>
+          <p>I designed information-extraction, entity-resolution, knowledge-graph, and risk-analysis models for the national e-commerce monitoring platform and a later related Zhejiang Fair Online initiative. We used Breaking Ties to prioritize uncertain examples for human labeling.</p>
           <p><strong>Project recognition:</strong> <a href="https://www.cac.gov.cn/2019-11/06/c_1574572465873381.htm">Xinhua</a> and <a href="https://news.cctv.com/2019/11/07/ARTIwM8W3kD1CmD0awg0K9Ri191107.shtml">CCTV</a> covered the national platform. Zhejiang Fair Online was one part of a broader reform practice, together with Zhejiang Takeout Online, that received a <a href="https://zjnews.zjol.com.cn/202202/t20220228_23870892.shtml">2021 provincial Gold Award</a>.</p>
         </div>
       </div>
@@ -316,7 +324,7 @@
           <div class="publication">
             <h3>Active Learning to Recognize Multiple Types of Plankton</h3>
             <p>First author · Journal of Machine Learning Research 6:589–613 · 2005. Introduced and evaluated the Breaking Ties approach for multiclass SVM active learning.</p>
-            <a href="https://www.jmlr.org/papers/v6/luo05a.html">Read the JMLR paper</a>
+            <a href="https://www.jmlr.org/papers/v6/luo05a.html">JMLR article</a> · <a href="https://cse.usf.edu/~lohall/papers/icpr04.pdf">Earlier ICPR paper (2004)</a>
           </div>
           <div class="publication">
             <h3>Investor Sentiment Analysis of Financial Texts Based on GPT and RoBERTa</h3>
@@ -335,20 +343,34 @@
           </div>
         </div>
         <aside class="research-aside" aria-label="Research continuity">
-          <h3>Breaking Ties in later NLP studies</h3>
-          <p>Later NLP studies evaluated Breaking Ties alongside newer classifiers, including Transformer-based systems.</p>
+          <h3>Breaking Ties beyond plankton</h3>
+          <p>AIDE used Breaking Ties to select wildlife images for expert annotation. The small-text team implemented it for text classification and compared eight sampling methods across five datasets. Breaking Ties led on three of four aggregate measures in their 2023 study with BERT and SetFit.</p>
           <ul>
             <li><a href="https://aclanthology.org/2022.findings-acl.172/">Findings of ACL 2022 study</a></li>
             <li><a href="https://aclanthology.org/2023.eacl-demo.11/">EACL 2023 study</a></li>
           </ul>
+          <h3 style="margin-top:2em">Granted patents</h3>
+          <p>I am a named inventor on one U.S. patent and seven Chinese invention patents.</p>
+          <ul>
+            <li><a href="https://patents.google.com/patent/US8099415B2/en">Job listing similarity · US 8,099,415</a></li>
+            <li><a href="https://patents.google.com/patent/CN110363102B/zh">Object identification in PDFs</a></li>
+            <li><a href="https://patents.google.com/patent/CN110263333B/zh">Tree-based sentiment analysis</a></li>
+            <li><a href="https://patents.google.com/patent/CN112115252B/zh">Assisted writing</a></li>
+            <li><a href="https://patents.google.com/patent/CN112364659B/zh">Semantic representation learning</a></li>
+            <li><a href="https://patents.google.com/patent/CN114880464B/zh">Human–AI text classification</a></li>
+            <li><a href="https://patents.google.com/patent/CN114462422B/zh">Counterfactual data generation</a></li>
+            <li><a href="https://patents.google.com/patent/CN114429212B/zh">Tracking knowledge acquisition</a></li>
+          </ul>
         </aside>
       </div>
       <div class="wrap talks">
-        <h3>Selected technical talks</h3>
+        <h3>Selected talks and interviews</h3>
         <ul>
-          <li><a href="https://hub.baai.ac.cn/view/4136">CCKS Industry Forum (2020): knowledge platforms and intelligent writing that integrate knowledge and data</a> · video.</li>
-          <li>CSIAM Annual Meeting (2024): LLM-based financial document and data intelligence.</li>
-          <li>CSIAM Annual Meeting (2025): LLM-based intelligent credit analysis.</li>
+          <li><strong>CSIAM Annual Meeting · 2024 and 2025</strong> — Financial document and data intelligence, followed by a workshop talk on Zhongyuan Bank’s intelligent credit assistant and LLM-based report drafting.</li>
+          <li><strong>Innovation in China · 2023</strong> — Beijing FinTech Academy interviewed me about founding Ronghui and developing financial AI products, from knowledge graphs to language models.</li>
+          <li><strong>CCKS Industry Forum · 2020</strong> — <a href="https://hub.baai.ac.cn/view/4136">Integrating knowledge and data for intelligent writing</a> (video).</li>
+          <li><strong>China FinTech Forum · 2019</strong> — <em>The Chinese Banker</em> published my roundtable remarks on financial knowledge extraction and dialogue systems.</li>
+          <li><strong>China International Big Data Industry Expo · 2018 and 2019</strong> — Intelligent assistants for financial services.</li>
         </ul>
       </div>
     </section>
@@ -357,17 +379,25 @@
       <div class="wrap">
         <div class="section-head">
           <p class="eyebrow">Research community</p>
-          <h2 id="service-title">Reviewing and service</h2>
-          <p class="section-intro">My service includes journal and research-proposal review, graduate thesis evaluation, and professional committee work.</p>
+          <h2 id="service-title">Peer review, teaching and service</h2>
         </div>
         <div class="research-snapshot">
           <div>
-            <h3>Review experience</h3>
-            <p>Review experience includes journal peer review for <em>IEEE Transactions on Audio, Speech and Language Processing</em> and research-proposal review for the U.S. National Science Foundation.</p>
+            <h3>Academic service</h3>
+            <p>Senior Area Chair, COLING 2027 · Dialogue and Interactive Systems</p>
+            <p style="margin-top:12px">I have reviewed proposals for the U.S. National Science Foundation and papers for <em>IEEE/ACM Transactions on Audio, Speech, and Language Processing</em>.</p>
           </div>
           <div>
-            <h3>Graduate and professional service</h3>
-            <p>Reviewed more than ten master's theses at Tsinghua Shenzhen International Graduate School over approximately the past three years. Elected <a href="https://www.caai.cn/site/content/4602.html">Standing Committee Member of the CAAI Intelligent Energy Committee</a> in 2025.</p>
+            <h3>Professional service</h3>
+            <p>In 2025, I was elected to the <a href="https://www.caai.cn/site/content/4602.html">Standing Committee of the CAAI Intelligent Energy Committee</a>.</p>
+          </div>
+          <div>
+            <h3>Graduate teaching at Tsinghua University</h3>
+            <p>Since 2019, I have taught the AI module of a graduate FinTech course at Tsinghua’s Shenzhen campus. I co-authored the course textbook, <em>A Practical Course in Financial Technology</em> (Tsinghua University Press, 2023).</p>
+          </div>
+          <div>
+            <h3>Student assessment</h3>
+            <p>I designed the algorithms behind a course platform that grades assignments and identifies gaps in understanding. As an external reviewer for Tsinghua University, I evaluated ten master’s theses in 2023 and 2024.</p>
           </div>
         </div>
       </div>
@@ -378,8 +408,9 @@
         <div>
           <p class="eyebrow">Background</p>
           <h2 id="about-title">Researcher and technical founder</h2>
-          <p>I founded Beijing Ronghui Jinxin Information Technology in 2010 and have led product direction and AI architecture across financial knowledge services, document analysis, risk models, and agent systems. Earlier, I worked on semantic travel search at UpTake and search engineering at SimplyHired.</p>
-          <p>Across these projects, I have worked both as a researcher shaping technical methods and as a founder setting product direction and leading system architecture.</p>
+          <p>I founded Beijing Ronghui Jinxin Information Technology in 2010, served as CEO and now chair the company. I led Ronghui through the acquisition of a controlling stake by a Shanghai Stock Exchange–listed company in June 2026.</p>
+          <p>Ronghui was included in the <a href="https://assets.kpmg.com/content/dam/kpmg/cn/pdf/en/2023/01/china-fintech-50-2022.pdf">KPMG China Fintech 50 Emerging Enterprises list</a> in 2022 and received the <a href="https://thuifr.pbcsf.tsinghua.edu.cn/info/1051/2497.htm">Most Popular with Investors award</a> at the Fifth Global FinTech Entrepreneurship Competition in 2023.</p>
+          <p>Before founding Ronghui, I managed engineering for semantic travel search at UpTake (2007–2009) and worked on search ranking and job matching at SimplyHired (2005–2007).</p>
         </div>
         <div>
           <ul class="plain-list" aria-label="Education and service">
